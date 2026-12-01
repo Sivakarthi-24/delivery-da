@@ -10,7 +10,8 @@
     "serve": "node server.js"
   },
   "dependencies": {
-    "phaser": "^3.80.1"
+    "phaser": "^3.80.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "vite": "^5.2.0"
