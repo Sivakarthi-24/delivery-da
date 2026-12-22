@@ -1,5 +1,6 @@
 {
   "version": 2,
+  "installCommand": "cache_dir=\"${npm_config_cache_dir:-$HOME/.npm}\"; env -u npm_config_cache_dir npm_config_cache=\"$cache_dir\" npm install",
   "buildCommand": "node build.js",
   "outputDirectory": "dist"
 }
