@@ -1,0 +1,81 @@
+/* DELIVERY DA! - Global Base Styles & Responsive Viewport */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700;800&family=Rajdhani:wght@600;700&display=swap');
+
+:root {
+  --color-purple: #241642;
+  --color-orange: #FF793F;
+  --color-yellow: #FFD45C;
+  --color-teal: #20B8A5;
+  --color-cream: #FFF3D8;
+  --color-green: #5B9E55;
+  --color-red: #E74C3C;
+  --color-dark: #1A122B;
+  --color-card-bg: rgba(36, 22, 66, 0.94);
+  --color-gold: #F1C40F;
+  --font-main: 'Fredoka', 'Noto Sans Tamil', sans-serif;
+  --font-num: 'Rajdhani', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: manipulation;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #10081C;
+  font-family: var(--font-main);
+  color: var(--color-cream);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#game-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: 480px;
+  max-height: 850px;
+  background: #000;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), 0 0 20px rgba(255, 121, 63, 0.25);
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+@media (min-width: 768px) {
+  #game-wrapper {
+    border: 3px solid rgba(255, 212, 92, 0.3);
+  }
+}
+
+#phaser-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+#ui-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.interactive {
+  pointer-events: auto;
+}
